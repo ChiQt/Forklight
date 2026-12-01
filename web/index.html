@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111614">
+  <meta name="description" content="Take the less likely word. A tiny, local-first LLM playground for branching stories on a probability budget.">
+  <title>Forklight — Every word is a fork.</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <a class="brand" href="./" aria-label="Forklight home"><img src="icon.svg" alt="" width="32" height="32">forklight<span class="version">v1.0</span></a>
+      <nav aria-label="Main"><a href="https://github.com/ChiQt" target="_blank" rel="noreferrer">by ChiQt <span aria-hidden="true">↗</span></a><button id="help" class="plain" data-i18n="how">How to play</button><button id="language" class="language" aria-label="Switch to Chinese">中文</button></nav>
+    </header>
+
+    <section class="hero" aria-labelledby="title">
+      <div><p class="eyebrow"><span class="tiny-fork">⑂</span> <span data-i18n="eyebrow">A SMALL LAB FOR LANGUAGE MODEL WHAT-IFS</span></p><h1 id="title" data-i18n="title">Every word is a <em>fork.</em></h1><p class="intro" data-i18n="intro">Take the less likely word. See where the story goes.</p></div>
+      <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 330 150"><defs><linearGradient id="fade"><stop stop-color="#b7d6bb" stop-opacity=".1"/><stop offset="1" stop-color="#b9ef78"/></linearGradient></defs><path d="M0 75H90C145 75 145 24 200 24H310M90 75H310M90 75C145 75 145 126 200 126H310" fill="none" stroke="#35483d" stroke-width="1.5"/><path d="M0 75H90C145 75 145 24 200 24H310" fill="none" stroke="url(#fade)" stroke-width="2"/><circle cx="90" cy="75" r="5" fill="#b9ef78"/><circle cx="220" cy="24" r="4" fill="#b9ef78"/><circle cx="260" cy="75" r="4" fill="#dcae76"/><circle cx="202" cy="126" r="4" fill="#73877b"/><text x="232" y="18" fill="#b9ef78">what if?</text><text x="235" y="117" fill="#73877b">the usual way</text></svg></div>
+    </section>
+
+    <main>
+      <div class="control-bar">
+        <div class="mode-switch" role="group" aria-label="Data source"><button id="demo-mode" class="selected" data-i18n="demo">Story demo</button><button id="live-mode" data-i18n="live">Your model</button></div>
+        <label class="scenario-label"><span data-i18n="scene">SCENE</span><select id="scenario" aria-label="Story scene"></select></label>
+        <button id="settings" class="plain settings" data-i18n="settings">Experiment settings</button>
+        <button id="restart" class="outline" data-i18n="restart">New run</button>
+      </div>
+      <section id="live-panel" class="live-panel" hidden>
+        <div><h2 data-i18n="liveTitle">Bring your own language model.</h2><p id="connection"></p></div>
+        <label for="prompt" data-i18n="promptLabel">Completion prompt</label><textarea id="prompt" rows="3" maxlength="12000">Continue this short science-fiction story in English. Write prose, not a puzzle or a list.
+
+Story: The last lighthouse on Earth received a message from the stars. The keeper opened the envelope and found</textarea>
+        <button id="generate" class="accent" data-i18n="generate">Generate a starting path</button>
+      </section>
+      <div class="mission-bar"><span class="mission-icon" aria-hidden="true">◎</span><div><span class="eyebrow" data-i18n="missionLabel">YOUR MISSION</span><p id="mission"></p></div><span class="mission-note" data-i18n="missionNote">You decide when the story gets there.</span></div>
+
+      <div class="workbench">
+        <aside class="paths-panel" aria-label="Branch history">
+          <div class="panel-title"><h2 data-i18n="paths">Your paths</h2><span id="path-count" class="count">01</span></div>
+          <div id="paths" class="paths"></div>
+          <div class="budget-box"><div class="budget-heading"><span data-i18n="budget">Detour budget</span><span class="tag">bits</span></div><div class="budget-value"><span id="remaining">8.00</span><span id="budget-total"> / 8</span></div><div class="meter"><div id="budget-meter"></div></div><p data-i18n="budgetHint">Less likely choices cost more. Spend a little. Change a lot.</p></div>
+          <div class="path-tools"><button id="example" class="plain" data-i18n="example">Real Qwen example</button><button id="export" class="plain" data-i18n="export">Export experiment</button><button id="import" class="plain" data-i18n="import">Import experiment</button><input id="import-file" type="file" accept="application/json,.json" hidden></div>
+        </aside>
+
+        <section class="story-panel" aria-label="Generated story">
+          <div class="story-toolbar"><div class="tabs" role="group" aria-label="Story view"><button id="story-tab" class="selected" data-i18n="story">Story</button><button id="compare-tab" data-i18n="compare">Compare paths</button></div><span id="source-badge" class="source-badge">ILLUSTRATIVE DEMO</span></div>
+          <div id="story-view"><div class="story-content"><div class="prompt-label" data-i18n="starting">THE STARTING LINE</div><p id="prompt-display" class="prompt-display"></p><div class="story-rule"></div><div id="tokens" class="tokens"></div></div><div class="story-hint"><span aria-hidden="true">⌁</span><span data-i18n="tokenHint">Click a word to inspect its alternatives. Underlined words have demo forks.</span></div></div>
+          <div id="compare-view" hidden></div>
+          <div class="story-bottom"><span id="model-label"></span><span id="run-meta"></span></div>
+        </section>
+
+        <aside class="inspector" aria-label="Token alternatives"><div class="panel-title"><h2 data-i18n="nextWord">What if it said…</h2><span class="tiny-fork">⑂</span></div><div id="inspector"></div></aside>
+      </div>
+
+      <div class="explanation"><span class="formula">Δ bits = log₂(p<sub>best</sub> / p<sub>choice</sub>)</span><p data-i18n="explanation">A detour measures the local probability gap, not creativity or truth. Each new path keeps the original intact.</p><button id="math-help" class="plain" data-i18n="learn">Behind the experiment</button></div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </main>
+
+    <footer><span>forklight <span class="footer-cross">/</span> <span data-i18n="footer">Small code. Many possible worlds.</span></span><span data-i18n="local">No account. No tracking. Runs locally.</span></footer>
+  </div>
+
+  <dialog id="help-dialog"><div class="dialog-heading"><span class="eyebrow">FORKLIGHT FIELD GUIDE</span><button class="close plain" aria-label="Close dialog">✕</button></div><h2 data-i18n="helpTitle">One small choice.<br>A different story.</h2><div data-i18n="helpBody"></div><button class="close accent" data-i18n="gotIt">Let's explore</button></dialog>
+  <dialog id="settings-dialog"><div class="dialog-heading"><h2 data-i18n="settings">Experiment settings</h2><button class="close plain" aria-label="Close dialog">✕</button></div><p data-i18n="settingsNote">Applied to your next new run. The demo uses fixed, handcrafted continuations.</p><form id="settings-form"><label><span data-i18n="budget">Detour budget</span><input id="budget-input" type="number" min="0" max="64" step="0.5" value="8" required></label><label>Temperature<input id="temperature-input" type="number" min="0" max="2" step="0.1" value="0.8" required></label><label>Seed<input id="seed-input" type="number" min="0" max="2147483647" step="1" value="42" required></label><button class="accent" type="submit" data-i18n="saveSettings">Save settings</button></form></dialog>
+</body>
+</html>

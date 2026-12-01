@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "model": "Qwen3-4B-Instruct-2507",
+  "transport": "browser -> local SSH tunnel -> Python bridge -> Transformers experiment adapter",
+  "checks": [
+    "actual live UI generation",
+    "64 returned root tokens",
+    "five model alternatives at intervention",
+    "paper to parchment fork",
+    "budget agrees with recorded raw logprobs",
+    "original remains unchanged in comparison",
+    "no browser runtime exceptions"
+  ]
+}

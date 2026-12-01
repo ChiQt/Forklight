@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "runtime": {
+    "model": "Qwen3-4B-Instruct-2507",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "load_seconds": 32.875
+  },
+  "parameters": {
+    "prompt": "Continue this short science-fiction story in English. Write prose, not a puzzle or a list.\n\nStory: The last lighthouse on Earth received a message from the stars. The keeper opened the envelope and found",
+    "max_tokens": 48,
+    "temperature": 0.8,
+    "seed": 42
+  },
+  "probability_semantics": "raw model log probabilities before sampling transformations",
+  "fork_index": 4,
+  "original_token": " paper",
+  "forced_candidate": {
+    "text": " parchment",
+    "logprob": -3.840879440307617
+  },
+  "detour_bits": 5.410106521571685,
+  "root_tokens": 48,
+  "continuation_tokens": 48,
+  "checks": [
+    "root trace reconstructs text",
+    "fork tail reconstructs text",
+    "original response unchanged",
+    "fork preserves prefix",
+    "finite top candidates"
+  ],
+  "elapsed_seconds": 4.485
+}

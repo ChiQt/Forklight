@@ -1,0 +1,2677 @@
+{
+  "version": 1,
+  "prompt": "Continue this short science-fiction story in English. Write prose, not a puzzle or a list.\n\nStory: The last lighthouse on Earth received a message from the stars. The keeper opened the envelope and found",
+  "budget": 8,
+  "temperature": 0.8,
+  "seed": 42,
+  "source": "live",
+  "branches": [
+    {
+      "text": " a single sheet of paper with a single line of text: \"We are not alone.\" He stared at it, cautious, almost afraid. It had come from a star system 12,000 light-years away. The message",
+      "tokens": [
+        {
+          "text": " a",
+          "logprob": -0.3511396050453186,
+          "alternatives": [
+            {
+              "text": " a",
+              "logprob": -0.3511396050453186
+            },
+            {
+              "text": " only",
+              "logprob": -2.351139545440674
+            },
+            {
+              "text": " not",
+              "logprob": -2.476139545440674
+            },
+            {
+              "text": " it",
+              "logprob": -3.476139545440674
+            },
+            {
+              "text": " inside",
+              "logprob": -3.726139545440674
+            }
+          ]
+        },
+        {
+          "text": " single",
+          "logprob": -0.4322688579559326,
+          "alternatives": [
+            {
+              "text": " single",
+              "logprob": -0.4322688579559326
+            },
+            {
+              "text": " note",
+              "logprob": -2.6822688579559326
+            },
+            {
+              "text": " photograph",
+              "logprob": -3.5572688579559326
+            },
+            {
+              "text": " small",
+              "logprob": -3.8072688579559326
+            },
+            {
+              "text": " message",
+              "logprob": -4.057269096374512
+            }
+          ]
+        },
+        {
+          "text": " sheet",
+          "logprob": -2.4942939281463623,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -2.1192939281463623
+            },
+            {
+              "text": " grain",
+              "logprob": -2.4942939281463623
+            },
+            {
+              "text": " sheet",
+              "logprob": -2.4942939281463623
+            },
+            {
+              "text": " sentence",
+              "logprob": -2.7442939281463623
+            },
+            {
+              "text": " word",
+              "logprob": -2.8692939281463623
+            }
+          ]
+        },
+        {
+          "text": " of",
+          "logprob": -0.002489326987415552,
+          "alternatives": [
+            {
+              "text": " of",
+              "logprob": -0.002489326987415552
+            },
+            {
+              "text": " with",
+              "logprob": -7.12748908996582
+            },
+            {
+              "text": ".",
+              "logprob": -7.25248908996582
+            },
+            {
+              "text": ",",
+              "logprob": -7.50248908996582
+            },
+            {
+              "text": " inside",
+              "logprob": -9.25248908996582
+            }
+          ]
+        },
+        {
+          "text": " paper",
+          "logprob": -0.09087935835123062,
+          "alternatives": [
+            {
+              "text": " paper",
+              "logprob": -0.09087935835123062
+            },
+            {
+              "text": " parchment",
+              "logprob": -3.840879440307617
+            },
+            {
+              "text": " folded",
+              "logprob": -4.590879440307617
+            },
+            {
+              "text": " silver",
+              "logprob": -5.090879440307617
+            },
+            {
+              "text": " star",
+              "logprob": -5.215879440307617
+            }
+          ]
+        },
+        {
+          "text": " with",
+          "logprob": -0.5072985887527466,
+          "alternatives": [
+            {
+              "text": " with",
+              "logprob": -0.5072985887527466
+            },
+            {
+              "text": ".",
+              "logprob": -1.5072985887527466
+            },
+            {
+              "text": " inside",
+              "logprob": -2.757298469543457
+            },
+            {
+              "text": ",",
+              "logprob": -2.757298469543457
+            },
+            {
+              "text": " folded",
+              "logprob": -4.507298469543457
+            }
+          ]
+        },
+        {
+          "text": " a",
+          "logprob": -0.3803248107433319,
+          "alternatives": [
+            {
+              "text": " a",
+              "logprob": -0.3803248107433319
+            },
+            {
+              "text": " the",
+              "logprob": -2.1303248405456543
+            },
+            {
+              "text": " no",
+              "logprob": -2.8803248405456543
+            },
+            {
+              "text": " only",
+              "logprob": -3.7553248405456543
+            },
+            {
+              "text": " one",
+              "logprob": -4.005324840545654
+            }
+          ]
+        },
+        {
+          "text": " single",
+          "logprob": -1.0674265623092651,
+          "alternatives": [
+            {
+              "text": " single",
+              "logprob": -1.0674265623092651
+            },
+            {
+              "text": " message",
+              "logprob": -2.0674266815185547
+            },
+            {
+              "text": " drawing",
+              "logprob": -3.1924266815185547
+            },
+            {
+              "text": " simple",
+              "logprob": -3.3174266815185547
+            },
+            {
+              "text": " strange",
+              "logprob": -3.6924266815185547
+            }
+          ]
+        },
+        {
+          "text": " line",
+          "logprob": -1.762654185295105,
+          "alternatives": [
+            {
+              "text": " sentence",
+              "logprob": -0.512654185295105
+            },
+            {
+              "text": " line",
+              "logprob": -1.762654185295105
+            },
+            {
+              "text": " word",
+              "logprob": -1.887654185295105
+            },
+            {
+              "text": " phrase",
+              "logprob": -3.1376543045043945
+            },
+            {
+              "text": " equation",
+              "logprob": -4.2626543045043945
+            }
+          ]
+        },
+        {
+          "text": " of",
+          "logprob": -0.5700159668922424,
+          "alternatives": [
+            {
+              "text": " of",
+              "logprob": -0.5700159668922424
+            },
+            {
+              "text": ":",
+              "logprob": -1.3200159072875977
+            },
+            {
+              "text": " written",
+              "logprob": -1.9450159072875977
+            },
+            {
+              "text": " in",
+              "logprob": -4.445015907287598
+            },
+            {
+              "text": ".",
+              "logprob": -5.820015907287598
+            }
+          ]
+        },
+        {
+          "text": " text",
+          "logprob": -0.08378542959690094,
+          "alternatives": [
+            {
+              "text": " text",
+              "logprob": -0.08378542959690094
+            },
+            {
+              "text": " writing",
+              "logprob": -3.0837855339050293
+            },
+            {
+              "text": " words",
+              "logprob": -4.208785533905029
+            },
+            {
+              "text": " script",
+              "logprob": -4.958785533905029
+            },
+            {
+              "text": " code",
+              "logprob": -5.833785533905029
+            }
+          ]
+        },
+        {
+          "text": ":",
+          "logprob": -0.11441311985254288,
+          "alternatives": [
+            {
+              "text": ":",
+              "logprob": -0.11441311985254288
+            },
+            {
+              "text": ".",
+              "logprob": -2.989413022994995
+            },
+            {
+              "text": " written",
+              "logprob": -4.114413261413574
+            },
+            {
+              "text": " in",
+              "logprob": -4.489413261413574
+            },
+            {
+              "text": ",",
+              "logprob": -4.739413261413574
+            }
+          ]
+        },
+        {
+          "text": " \"",
+          "logprob": -0.21407324075698853,
+          "alternatives": [
+            {
+              "text": " \"",
+              "logprob": -0.21407324075698853
+            },
+            {
+              "text": " “",
+              "logprob": -2.0890731811523438
+            },
+            {
+              "text": " *",
+              "logprob": -3.0890731811523438
+            },
+            {
+              "text": " '",
+              "logprob": -4.776573181152344
+            },
+            {
+              "text": " *\"",
+              "logprob": -4.839073181152344
+            }
+          ]
+        },
+        {
+          "text": "We",
+          "logprob": -0.2751011550426483,
+          "alternatives": [
+            {
+              "text": "We",
+              "logprob": -0.2751011550426483
+            },
+            {
+              "text": "The",
+              "logprob": -2.7751011848449707
+            },
+            {
+              "text": "You",
+              "logprob": -3.0251011848449707
+            },
+            {
+              "text": "Welcome",
+              "logprob": -4.025101184844971
+            },
+            {
+              "text": "Do",
+              "logprob": -4.275101184844971
+            }
+          ]
+        },
+        {
+          "text": " are",
+          "logprob": -0.3026388883590698,
+          "alternatives": [
+            {
+              "text": " are",
+              "logprob": -0.3026388883590698
+            },
+            {
+              "text": " have",
+              "logprob": -2.0526390075683594
+            },
+            {
+              "text": "'re",
+              "logprob": -3.2401390075683594
+            },
+            {
+              "text": " remember",
+              "logprob": -4.240139007568359
+            },
+            {
+              "text": " see",
+              "logprob": -4.302639007568359
+            }
+          ]
+        },
+        {
+          "text": " not",
+          "logprob": -0.4431239068508148,
+          "alternatives": [
+            {
+              "text": " not",
+              "logprob": -0.4431239068508148
+            },
+            {
+              "text": " still",
+              "logprob": -2.0681238174438477
+            },
+            {
+              "text": " coming",
+              "logprob": -2.4431238174438477
+            },
+            {
+              "text": " here",
+              "logprob": -3.3181238174438477
+            },
+            {
+              "text": " the",
+              "logprob": -3.4431238174438477
+            }
+          ]
+        },
+        {
+          "text": " alone",
+          "logprob": -0.04563450068235397,
+          "alternatives": [
+            {
+              "text": " alone",
+              "logprob": -0.04563450068235397
+            },
+            {
+              "text": " gone",
+              "logprob": -4.1706342697143555
+            },
+            {
+              "text": " lost",
+              "logprob": -4.5456342697143555
+            },
+            {
+              "text": " the",
+              "logprob": -5.4206342697143555
+            },
+            {
+              "text": " what",
+              "logprob": -5.9831342697143555
+            }
+          ]
+        },
+        {
+          "text": ".\"",
+          "logprob": -0.9214538335800171,
+          "alternatives": [
+            {
+              "text": ".\"",
+              "logprob": -0.9214538335800171
+            },
+            {
+              "text": ".",
+              "logprob": -1.171453833580017
+            },
+            {
+              "text": ".\"\n\n",
+              "logprob": -1.296453833580017
+            },
+            {
+              "text": ",",
+              "logprob": -4.171453952789307
+            },
+            {
+              "text": "\".",
+              "logprob": -7.421453952789307
+            }
+          ]
+        },
+        {
+          "text": " He",
+          "logprob": -2.539647340774536,
+          "alternatives": [
+            {
+              "text": " The",
+              "logprob": -0.5396474003791809
+            },
+            {
+              "text": "  \n\n",
+              "logprob": -2.164647340774536
+            },
+            {
+              "text": " He",
+              "logprob": -2.539647340774536
+            },
+            {
+              "text": " \n\n",
+              "logprob": -2.789647340774536
+            },
+            {
+              "text": " It",
+              "logprob": -3.664647340774536
+            }
+          ]
+        },
+        {
+          "text": " stared",
+          "logprob": -1.2177284955978394,
+          "alternatives": [
+            {
+              "text": " stared",
+              "logprob": -1.2177284955978394
+            },
+            {
+              "text": " read",
+              "logprob": -1.4677284955978394
+            },
+            {
+              "text": " looked",
+              "logprob": -1.5927284955978394
+            },
+            {
+              "text": " sat",
+              "logprob": -2.467728614807129
+            },
+            {
+              "text": " stood",
+              "logprob": -2.717728614807129
+            }
+          ]
+        },
+        {
+          "text": " at",
+          "logprob": -0.018638120964169502,
+          "alternatives": [
+            {
+              "text": " at",
+              "logprob": -0.018638120964169502
+            },
+            {
+              "text": " into",
+              "logprob": -4.3936381340026855
+            },
+            {
+              "text": ".",
+              "logprob": -6.0186381340026855
+            },
+            {
+              "text": ",",
+              "logprob": -6.1436381340026855
+            },
+            {
+              "text": " for",
+              "logprob": -7.1436381340026855
+            }
+          ]
+        },
+        {
+          "text": " it",
+          "logprob": -0.3868870437145233,
+          "alternatives": [
+            {
+              "text": " it",
+              "logprob": -0.3868870437145233
+            },
+            {
+              "text": " the",
+              "logprob": -1.1368870735168457
+            },
+            {
+              "text": " that",
+              "logprob": -11.511886596679688
+            },
+            {
+              "text": " this",
+              "logprob": -12.511886596679688
+            },
+            {
+              "text": " his",
+              "logprob": -13.261886596679688
+            }
+          ]
+        },
+        {
+          "text": ",",
+          "logprob": -0.5491898059844971,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -0.5491898059844971
+            },
+            {
+              "text": " for",
+              "logprob": -1.549189805984497
+            },
+            {
+              "text": ".",
+              "logprob": -1.799189805984497
+            },
+            {
+              "text": " in",
+              "logprob": -3.424189805984497
+            },
+            {
+              "text": " and",
+              "logprob": -5.424189567565918
+            }
+          ]
+        },
+        {
+          "text": " cautious",
+          "logprob": -12.097898483276367,
+          "alternatives": [
+            {
+              "text": " heart",
+              "logprob": -1.1603988409042358
+            },
+            {
+              "text": " his",
+              "logprob": -1.5353988409042358
+            },
+            {
+              "text": " then",
+              "logprob": -1.9103988409042358
+            },
+            {
+              "text": " the",
+              "logprob": -1.9103988409042358
+            },
+            {
+              "text": " breath",
+              "logprob": -3.7853989601135254
+            }
+          ]
+        },
+        {
+          "text": ",",
+          "logprob": -0.587949275970459,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -0.587949275970459
+            },
+            {
+              "text": ".",
+              "logprob": -1.087949275970459
+            },
+            {
+              "text": " and",
+              "logprob": -2.337949275970459
+            },
+            {
+              "text": " of",
+              "logprob": -5.212949275970459
+            },
+            {
+              "text": " but",
+              "logprob": -6.587949275970459
+            }
+          ]
+        },
+        {
+          "text": " almost",
+          "logprob": -3.4110734462738037,
+          "alternatives": [
+            {
+              "text": " then",
+              "logprob": -1.5360734462738037
+            },
+            {
+              "text": " as",
+              "logprob": -2.0360734462738037
+            },
+            {
+              "text": " and",
+              "logprob": -2.0360734462738037
+            },
+            {
+              "text": " skeptical",
+              "logprob": -3.0360734462738037
+            },
+            {
+              "text": " afraid",
+              "logprob": -3.0360734462738037
+            }
+          ]
+        },
+        {
+          "text": " afraid",
+          "logprob": -0.19120129942893982,
+          "alternatives": [
+            {
+              "text": " afraid",
+              "logprob": -0.19120129942893982
+            },
+            {
+              "text": " frightened",
+              "logprob": -3.9412012100219727
+            },
+            {
+              "text": " in",
+              "logprob": -4.066201210021973
+            },
+            {
+              "text": " trembling",
+              "logprob": -4.191201210021973
+            },
+            {
+              "text": " skeptical",
+              "logprob": -4.191201210021973
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "logprob": -0.17145183682441711,
+          "alternatives": [
+            {
+              "text": ".",
+              "logprob": -0.17145183682441711
+            },
+            {
+              "text": " to",
+              "logprob": -2.1714518070220947
+            },
+            {
+              "text": ",",
+              "logprob": -3.7964518070220947
+            },
+            {
+              "text": " of",
+              "logprob": -4.421452045440674
+            },
+            {
+              "text": ".\n\n",
+              "logprob": -4.796452045440674
+            }
+          ]
+        },
+        {
+          "text": " It",
+          "logprob": -2.938782215118408,
+          "alternatives": [
+            {
+              "text": " The",
+              "logprob": -1.0637822151184082
+            },
+            {
+              "text": " He",
+              "logprob": -1.4387822151184082
+            },
+            {
+              "text": " It",
+              "logprob": -2.938782215118408
+            },
+            {
+              "text": " Then",
+              "logprob": -3.126282215118408
+            },
+            {
+              "text": " But",
+              "logprob": -3.188782215118408
+            }
+          ]
+        },
+        {
+          "text": " had",
+          "logprob": -1.2333612442016602,
+          "alternatives": [
+            {
+              "text": " was",
+              "logprob": -1.1083612442016602
+            },
+            {
+              "text": " wasn",
+              "logprob": -1.2333612442016602
+            },
+            {
+              "text": " had",
+              "logprob": -1.2333612442016602
+            },
+            {
+              "text": " came",
+              "logprob": -3.35836124420166
+            },
+            {
+              "text": " could",
+              "logprob": -3.48336124420166
+            }
+          ]
+        },
+        {
+          "text": " come",
+          "logprob": -0.5975804924964905,
+          "alternatives": [
+            {
+              "text": " come",
+              "logprob": -0.5975804924964905
+            },
+            {
+              "text": " been",
+              "logprob": -1.4725804328918457
+            },
+            {
+              "text": " no",
+              "logprob": -2.2225804328918457
+            },
+            {
+              "text": " arrived",
+              "logprob": -2.5975804328918457
+            },
+            {
+              "text": " not",
+              "logprob": -4.222580432891846
+            }
+          ]
+        },
+        {
+          "text": " from",
+          "logprob": -0.18348093330860138,
+          "alternatives": [
+            {
+              "text": " from",
+              "logprob": -0.18348093330860138
+            },
+            {
+              "text": " through",
+              "logprob": -2.183480978012085
+            },
+            {
+              "text": " not",
+              "logprob": -4.433480739593506
+            },
+            {
+              "text": " without",
+              "logprob": -4.558480739593506
+            },
+            {
+              "text": " in",
+              "logprob": -4.683480739593506
+            }
+          ]
+        },
+        {
+          "text": " a",
+          "logprob": -0.5554913878440857,
+          "alternatives": [
+            {
+              "text": " a",
+              "logprob": -0.5554913878440857
+            },
+            {
+              "text": " beyond",
+              "logprob": -2.0554914474487305
+            },
+            {
+              "text": " the",
+              "logprob": -2.0554914474487305
+            },
+            {
+              "text": " deep",
+              "logprob": -2.6804914474487305
+            },
+            {
+              "text": " outside",
+              "logprob": -3.6804914474487305
+            }
+          ]
+        },
+        {
+          "text": " star",
+          "logprob": -0.9172544479370117,
+          "alternatives": [
+            {
+              "text": " star",
+              "logprob": -0.9172544479370117
+            },
+            {
+              "text": " place",
+              "logprob": -1.6672544479370117
+            },
+            {
+              "text": " source",
+              "logprob": -1.7922544479370117
+            },
+            {
+              "text": " distant",
+              "logprob": -3.4172544479370117
+            },
+            {
+              "text": " point",
+              "logprob": -3.7922544479370117
+            }
+          ]
+        },
+        {
+          "text": " system",
+          "logprob": -0.16343051195144653,
+          "alternatives": [
+            {
+              "text": " system",
+              "logprob": -0.16343051195144653
+            },
+            {
+              "text": " so",
+              "logprob": -3.5384304523468018
+            },
+            {
+              "text": " that",
+              "logprob": -3.6634304523468018
+            },
+            {
+              "text": " ",
+              "logprob": -3.9134304523468018
+            },
+            {
+              "text": ",",
+              "logprob": -3.9134304523468018
+            }
+          ]
+        },
+        {
+          "text": " ",
+          "logprob": -0.9209072589874268,
+          "alternatives": [
+            {
+              "text": " ",
+              "logprob": -0.9209072589874268
+            },
+            {
+              "text": " so",
+              "logprob": -1.9209072589874268
+            },
+            {
+              "text": " beyond",
+              "logprob": -2.2959072589874268
+            },
+            {
+              "text": " far",
+              "logprob": -2.5459072589874268
+            },
+            {
+              "text": " that",
+              "logprob": -3.0459072589874268
+            }
+          ]
+        },
+        {
+          "text": "1",
+          "logprob": -0.9005411863327026,
+          "alternatives": [
+            {
+              "text": "1",
+              "logprob": -0.9005411863327026
+            },
+            {
+              "text": "2",
+              "logprob": -1.6505411863327026
+            },
+            {
+              "text": "3",
+              "logprob": -1.9005411863327026
+            },
+            {
+              "text": "4",
+              "logprob": -2.400541305541992
+            },
+            {
+              "text": "5",
+              "logprob": -3.025541305541992
+            }
+          ]
+        },
+        {
+          "text": "2",
+          "logprob": -0.42911607027053833,
+          "alternatives": [
+            {
+              "text": "2",
+              "logprob": -0.42911607027053833
+            },
+            {
+              "text": "7",
+              "logprob": -2.1791160106658936
+            },
+            {
+              "text": "4",
+              "logprob": -2.6791160106658936
+            },
+            {
+              "text": "3",
+              "logprob": -3.1791160106658936
+            },
+            {
+              "text": ",",
+              "logprob": -3.1791160106658936
+            }
+          ]
+        },
+        {
+          "text": ",",
+          "logprob": -0.21132992208003998,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -0.21132992208003998
+            },
+            {
+              "text": " light",
+              "logprob": -2.336329936981201
+            },
+            {
+              "text": "0",
+              "logprob": -2.961329936981201
+            },
+            {
+              "text": " million",
+              "logprob": -3.961329936981201
+            },
+            {
+              "text": " billion",
+              "logprob": -4.586329936981201
+            }
+          ]
+        },
+        {
+          "text": "0",
+          "logprob": -0.004761784803122282,
+          "alternatives": [
+            {
+              "text": "0",
+              "logprob": -0.004761784803122282
+            },
+            {
+              "text": "7",
+              "logprob": -6.504761695861816
+            },
+            {
+              "text": "3",
+              "logprob": -7.004761695861816
+            },
+            {
+              "text": "8",
+              "logprob": -7.129761695861816
+            },
+            {
+              "text": "4",
+              "logprob": -7.379761695861816
+            }
+          ]
+        },
+        {
+          "text": "0",
+          "logprob": -0.000009179073458653875,
+          "alternatives": [
+            {
+              "text": "0",
+              "logprob": -0.000009179073458653875
+            },
+            {
+              "text": "4",
+              "logprob": -13.125009536743164
+            },
+            {
+              "text": "3",
+              "logprob": -13.125009536743164
+            },
+            {
+              "text": "7",
+              "logprob": -13.250009536743164
+            },
+            {
+              "text": "8",
+              "logprob": -13.875009536743164
+            }
+          ]
+        },
+        {
+          "text": "0",
+          "logprob": -0.0000040531076592742465,
+          "alternatives": [
+            {
+              "text": "0",
+              "logprob": -0.0000040531076592742465
+            },
+            {
+              "text": "1",
+              "logprob": -12.625003814697266
+            },
+            {
+              "text": "3",
+              "logprob": -15.375003814697266
+            },
+            {
+              "text": "7",
+              "logprob": -15.500003814697266
+            },
+            {
+              "text": "4",
+              "logprob": -15.625003814697266
+            }
+          ]
+        },
+        {
+          "text": " light",
+          "logprob": -0.0005133026279509068,
+          "alternatives": [
+            {
+              "text": " light",
+              "logprob": -0.0005133026279509068
+            },
+            {
+              "text": " parse",
+              "logprob": -7.750513076782227
+            },
+            {
+              "text": " years",
+              "logprob": -9.500513076782227
+            },
+            {
+              "text": " lights",
+              "logprob": -13.375513076782227
+            },
+            {
+              "text": " million",
+              "logprob": -13.375513076782227
+            }
+          ]
+        },
+        {
+          "text": "-years",
+          "logprob": -0.10055495798587799,
+          "alternatives": [
+            {
+              "text": "-years",
+              "logprob": -0.10055495798587799
+            },
+            {
+              "text": " years",
+              "logprob": -2.350554943084717
+            },
+            {
+              "text": "years",
+              "logprob": -7.975554943084717
+            },
+            {
+              "text": "-year",
+              "logprob": -12.600555419921875
+            },
+            {
+              "text": "-",
+              "logprob": -13.975555419921875
+            }
+          ]
+        },
+        {
+          "text": " away",
+          "logprob": -0.0008534126682206988,
+          "alternatives": [
+            {
+              "text": " away",
+              "logprob": -0.0008534126682206988
+            },
+            {
+              "text": " across",
+              "logprob": -7.750853538513184
+            },
+            {
+              "text": " distant",
+              "logprob": -8.375853538513184
+            },
+            {
+              "text": " beyond",
+              "logprob": -9.125853538513184
+            },
+            {
+              "text": " from",
+              "logprob": -9.500853538513184
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "logprob": -0.2354584038257599,
+          "alternatives": [
+            {
+              "text": ".",
+              "logprob": -0.2354584038257599
+            },
+            {
+              "text": ",",
+              "logprob": -1.8604583740234375
+            },
+            {
+              "text": " —",
+              "logprob": -3.4854583740234375
+            },
+            {
+              "text": "—",
+              "logprob": -4.4854583740234375
+            },
+            {
+              "text": " –",
+              "logprob": -5.4854583740234375
+            }
+          ]
+        },
+        {
+          "text": " The",
+          "logprob": -0.9906636476516724,
+          "alternatives": [
+            {
+              "text": " The",
+              "logprob": -0.9906636476516724
+            },
+            {
+              "text": " How",
+              "logprob": -1.2406636476516724
+            },
+            {
+              "text": " No",
+              "logprob": -1.7406636476516724
+            },
+            {
+              "text": " It",
+              "logprob": -3.490663528442383
+            },
+            {
+              "text": " There",
+              "logprob": -3.615663528442383
+            }
+          ]
+        },
+        {
+          "text": " message",
+          "logprob": -0.30287304520606995,
+          "alternatives": [
+            {
+              "text": " message",
+              "logprob": -0.30287304520606995
+            },
+            {
+              "text": " signal",
+              "logprob": -2.927873134613037
+            },
+            {
+              "text": " paper",
+              "logprob": -3.615373134613037
+            },
+            {
+              "text": " coordinates",
+              "logprob": -3.740373134613037
+            },
+            {
+              "text": " text",
+              "logprob": -3.740373134613037
+            }
+          ]
+        }
+      ],
+      "model": "Qwen3-4B-Instruct-2507",
+      "seed": 42,
+      "finish_reason": "length",
+      "source": "live",
+      "id": "b0",
+      "parentId": null,
+      "forkIndex": null,
+      "forcedText": null,
+      "cost": 0,
+      "totalCost": 0,
+      "interventions": []
+    },
+    {
+      "text": " a single sheet of parchment, written in a language he had never seen. The ink shimmered in the dim light, as if breathing.  \n\nThe keeper, Elias, sat at the edge of the rock platform, the sea churning below. He traced the first",
+      "tokens": [
+        {
+          "text": " a",
+          "logprob": -0.3511396050453186,
+          "alternatives": [
+            {
+              "text": " a",
+              "logprob": -0.3511396050453186
+            },
+            {
+              "text": " only",
+              "logprob": -2.351139545440674
+            },
+            {
+              "text": " not",
+              "logprob": -2.476139545440674
+            },
+            {
+              "text": " it",
+              "logprob": -3.476139545440674
+            },
+            {
+              "text": " inside",
+              "logprob": -3.726139545440674
+            }
+          ]
+        },
+        {
+          "text": " single",
+          "logprob": -0.4322688579559326,
+          "alternatives": [
+            {
+              "text": " single",
+              "logprob": -0.4322688579559326
+            },
+            {
+              "text": " note",
+              "logprob": -2.6822688579559326
+            },
+            {
+              "text": " photograph",
+              "logprob": -3.5572688579559326
+            },
+            {
+              "text": " small",
+              "logprob": -3.8072688579559326
+            },
+            {
+              "text": " message",
+              "logprob": -4.057269096374512
+            }
+          ]
+        },
+        {
+          "text": " sheet",
+          "logprob": -2.4942939281463623,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -2.1192939281463623
+            },
+            {
+              "text": " grain",
+              "logprob": -2.4942939281463623
+            },
+            {
+              "text": " sheet",
+              "logprob": -2.4942939281463623
+            },
+            {
+              "text": " sentence",
+              "logprob": -2.7442939281463623
+            },
+            {
+              "text": " word",
+              "logprob": -2.8692939281463623
+            }
+          ]
+        },
+        {
+          "text": " of",
+          "logprob": -0.002489326987415552,
+          "alternatives": [
+            {
+              "text": " of",
+              "logprob": -0.002489326987415552
+            },
+            {
+              "text": " with",
+              "logprob": -7.12748908996582
+            },
+            {
+              "text": ".",
+              "logprob": -7.25248908996582
+            },
+            {
+              "text": ",",
+              "logprob": -7.50248908996582
+            },
+            {
+              "text": " inside",
+              "logprob": -9.25248908996582
+            }
+          ]
+        },
+        {
+          "text": " parchment",
+          "logprob": -3.840879440307617,
+          "alternatives": [
+            {
+              "text": " paper",
+              "logprob": -0.09087935835123062
+            },
+            {
+              "text": " parchment",
+              "logprob": -3.840879440307617
+            },
+            {
+              "text": " folded",
+              "logprob": -4.590879440307617
+            },
+            {
+              "text": " silver",
+              "logprob": -5.090879440307617
+            },
+            {
+              "text": " star",
+              "logprob": -5.215879440307617
+            }
+          ],
+          "forced": true,
+          "referenceLogprob": -0.09087935835123062
+        },
+        {
+          "text": ",",
+          "logprob": -1.359147071838379,
+          "alternatives": [
+            {
+              "text": ".",
+              "logprob": -0.9841470122337341
+            },
+            {
+              "text": ",",
+              "logprob": -1.359147071838379
+            },
+            {
+              "text": " with",
+              "logprob": -1.609147071838379
+            },
+            {
+              "text": " inside",
+              "logprob": -2.734147071838379
+            },
+            {
+              "text": " that",
+              "logprob": -4.109147071838379
+            }
+          ]
+        },
+        {
+          "text": " written",
+          "logprob": -0.8222372531890869,
+          "alternatives": [
+            {
+              "text": " written",
+              "logprob": -0.8222372531890869
+            },
+            {
+              "text": " folded",
+              "logprob": -2.572237253189087
+            },
+            {
+              "text": " et",
+              "logprob": -3.072237253189087
+            },
+            {
+              "text": " ins",
+              "logprob": -3.134737253189087
+            },
+            {
+              "text": " covered",
+              "logprob": -3.572237253189087
+            }
+          ]
+        },
+        {
+          "text": " in",
+          "logprob": -0.00637876708060503,
+          "alternatives": [
+            {
+              "text": " in",
+              "logprob": -0.00637876708060503
+            },
+            {
+              "text": " not",
+              "logprob": -6.131378650665283
+            },
+            {
+              "text": " on",
+              "logprob": -6.506378650665283
+            },
+            {
+              "text": " with",
+              "logprob": -6.631378650665283
+            },
+            {
+              "text": " entirely",
+              "logprob": -7.381378650665283
+            }
+          ]
+        },
+        {
+          "text": " a",
+          "logprob": -0.1533319503068924,
+          "alternatives": [
+            {
+              "text": " a",
+              "logprob": -0.1533319503068924
+            },
+            {
+              "text": " an",
+              "logprob": -2.153331995010376
+            },
+            {
+              "text": " ancient",
+              "logprob": -4.778331756591797
+            },
+            {
+              "text": " the",
+              "logprob": -5.778331756591797
+            },
+            {
+              "text": " symbols",
+              "logprob": -5.903331756591797
+            }
+          ]
+        },
+        {
+          "text": " language",
+          "logprob": -0.10275144875049591,
+          "alternatives": [
+            {
+              "text": " language",
+              "logprob": -0.10275144875049591
+            },
+            {
+              "text": " script",
+              "logprob": -2.4777514934539795
+            },
+            {
+              "text": " strange",
+              "logprob": -5.6027512550354
+            },
+            {
+              "text": " code",
+              "logprob": -6.3527512550354
+            },
+            {
+              "text": " foreign",
+              "logprob": -6.9777512550354
+            }
+          ]
+        },
+        {
+          "text": " he",
+          "logprob": -0.5235468149185181,
+          "alternatives": [
+            {
+              "text": " he",
+              "logprob": -0.5235468149185181
+            },
+            {
+              "text": " no",
+              "logprob": -2.0235466957092285
+            },
+            {
+              "text": " older",
+              "logprob": -2.3985466957092285
+            },
+            {
+              "text": " that",
+              "logprob": -2.6485466957092285
+            },
+            {
+              "text": " not",
+              "logprob": -3.2735466957092285
+            }
+          ]
+        },
+        {
+          "text": " had",
+          "logprob": -1.130734920501709,
+          "alternatives": [
+            {
+              "text": " didn",
+              "logprob": -1.005734920501709
+            },
+            {
+              "text": " had",
+              "logprob": -1.130734920501709
+            },
+            {
+              "text": " couldn",
+              "logprob": -2.255734920501709
+            },
+            {
+              "text": "'d",
+              "logprob": -2.755734920501709
+            },
+            {
+              "text": " could",
+              "logprob": -3.130734920501709
+            }
+          ]
+        },
+        {
+          "text": " never",
+          "logprob": -0.02652173675596714,
+          "alternatives": [
+            {
+              "text": " never",
+              "logprob": -0.02652173675596714
+            },
+            {
+              "text": " not",
+              "logprob": -3.776521682739258
+            },
+            {
+              "text": " no",
+              "logprob": -6.026521682739258
+            },
+            {
+              "text": " only",
+              "logprob": -7.526521682739258
+            },
+            {
+              "text": " seen",
+              "logprob": -9.026521682739258
+            }
+          ]
+        },
+        {
+          "text": " seen",
+          "logprob": -0.00472025852650404,
+          "alternatives": [
+            {
+              "text": " seen",
+              "logprob": -0.00472025852650404
+            },
+            {
+              "text": " heard",
+              "logprob": -6.254720211029053
+            },
+            {
+              "text": " encountered",
+              "logprob": -6.629720211029053
+            },
+            {
+              "text": " before",
+              "logprob": -7.004720211029053
+            },
+            {
+              "text": " learned",
+              "logprob": -7.879720211029053
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "logprob": -0.6159992218017578,
+          "alternatives": [
+            {
+              "text": ".",
+              "logprob": -0.6159992218017578
+            },
+            {
+              "text": " before",
+              "logprob": -0.8659992218017578
+            },
+            {
+              "text": ".\n\n",
+              "logprob": -3.865999221801758
+            },
+            {
+              "text": ",",
+              "logprob": -4.365999221801758
+            },
+            {
+              "text": " —",
+              "logprob": -5.740999221801758
+            }
+          ]
+        },
+        {
+          "text": " The",
+          "logprob": -0.936093807220459,
+          "alternatives": [
+            {
+              "text": " The",
+              "logprob": -0.936093807220459
+            },
+            {
+              "text": " He",
+              "logprob": -1.311093807220459
+            },
+            {
+              "text": " But",
+              "logprob": -2.061093807220459
+            },
+            {
+              "text": " It",
+              "logprob": -2.936093807220459
+            },
+            {
+              "text": " At",
+              "logprob": -3.311093807220459
+            }
+          ]
+        },
+        {
+          "text": " ink",
+          "logprob": -1.033304214477539,
+          "alternatives": [
+            {
+              "text": " ink",
+              "logprob": -1.033304214477539
+            },
+            {
+              "text": " words",
+              "logprob": -1.533304214477539
+            },
+            {
+              "text": " script",
+              "logprob": -2.408304214477539
+            },
+            {
+              "text": " letters",
+              "logprob": -2.658304214477539
+            },
+            {
+              "text": " wind",
+              "logprob": -2.783304214477539
+            }
+          ]
+        },
+        {
+          "text": " shimmer",
+          "logprob": -0.5155940651893616,
+          "alternatives": [
+            {
+              "text": " shimmer",
+              "logprob": -0.5155940651893616
+            },
+            {
+              "text": " was",
+              "logprob": -1.1405940055847168
+            },
+            {
+              "text": " gl",
+              "logprob": -3.515594005584717
+            },
+            {
+              "text": " seemed",
+              "logprob": -4.265594005584717
+            },
+            {
+              "text": " had",
+              "logprob": -4.640594005584717
+            }
+          ]
+        },
+        {
+          "text": "ed",
+          "logprob": -3.576278118089249e-7,
+          "alternatives": [
+            {
+              "text": "ed",
+              "logprob": -3.576278118089249e-7
+            },
+            {
+              "text": "ing",
+              "logprob": -14.875
+            },
+            {
+              "text": " like",
+              "logprob": -20.5
+            },
+            {
+              "text": " slightly",
+              "logprob": -20.75
+            },
+            {
+              "text": "led",
+              "logprob": -20.875
+            }
+          ]
+        },
+        {
+          "text": " in",
+          "logprob": -2.6625990867614746,
+          "alternatives": [
+            {
+              "text": " faint",
+              "logprob": -1.1625992059707642
+            },
+            {
+              "text": " like",
+              "logprob": -1.4125992059707642
+            },
+            {
+              "text": " with",
+              "logprob": -2.0375990867614746
+            },
+            {
+              "text": " in",
+              "logprob": -2.6625990867614746
+            },
+            {
+              "text": ",",
+              "logprob": -2.6625990867614746
+            }
+          ]
+        },
+        {
+          "text": " the",
+          "logprob": -0.013974555768072605,
+          "alternatives": [
+            {
+              "text": " the",
+              "logprob": -0.013974555768072605
+            },
+            {
+              "text": " a",
+              "logprob": -5.263974666595459
+            },
+            {
+              "text": " moon",
+              "logprob": -5.513974666595459
+            },
+            {
+              "text": " sunlight",
+              "logprob": -6.888974666595459
+            },
+            {
+              "text": " strange",
+              "logprob": -7.513974666595459
+            }
+          ]
+        },
+        {
+          "text": " dim",
+          "logprob": -0.7638722062110901,
+          "alternatives": [
+            {
+              "text": " dim",
+              "logprob": -0.7638722062110901
+            },
+            {
+              "text": " candle",
+              "logprob": -2.0138721466064453
+            },
+            {
+              "text": " light",
+              "logprob": -2.0138721466064453
+            },
+            {
+              "text": " moon",
+              "logprob": -2.2638721466064453
+            },
+            {
+              "text": " sunlight",
+              "logprob": -3.0138721466064453
+            }
+          ]
+        },
+        {
+          "text": " light",
+          "logprob": -0.03570022061467171,
+          "alternatives": [
+            {
+              "text": " light",
+              "logprob": -0.03570022061467171
+            },
+            {
+              "text": " candle",
+              "logprob": -4.53570032119751
+            },
+            {
+              "text": " lantern",
+              "logprob": -4.66070032119751
+            },
+            {
+              "text": " glow",
+              "logprob": -5.91070032119751
+            },
+            {
+              "text": " lam",
+              "logprob": -5.91070032119751
+            }
+          ]
+        },
+        {
+          "text": ",",
+          "logprob": -0.553774893283844,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -0.553774893283844
+            },
+            {
+              "text": " of",
+              "logprob": -1.4287748336791992
+            },
+            {
+              "text": ".",
+              "logprob": -2.053774833679199
+            },
+            {
+              "text": ".\n\n",
+              "logprob": -3.803774833679199
+            },
+            {
+              "text": " like",
+              "logprob": -4.178774833679199
+            }
+          ]
+        },
+        {
+          "text": " as",
+          "logprob": -2.702458381652832,
+          "alternatives": [
+            {
+              "text": " and",
+              "logprob": -0.7024582624435425
+            },
+            {
+              "text": " shifting",
+              "logprob": -1.9524582624435425
+            },
+            {
+              "text": " reacting",
+              "logprob": -2.202458381652832
+            },
+            {
+              "text": " as",
+              "logprob": -2.702458381652832
+            },
+            {
+              "text": " like",
+              "logprob": -2.827458381652832
+            }
+          ]
+        },
+        {
+          "text": " if",
+          "logprob": -0.08898940682411194,
+          "alternatives": [
+            {
+              "text": " if",
+              "logprob": -0.08898940682411194
+            },
+            {
+              "text": " though",
+              "logprob": -2.463989496231079
+            },
+            {
+              "text": " it",
+              "logprob": -10.7139892578125
+            },
+            {
+              "text": " did",
+              "logprob": -11.0889892578125
+            },
+            {
+              "text": " the",
+              "logprob": -11.7139892578125
+            }
+          ]
+        },
+        {
+          "text": " breathing",
+          "logprob": -0.601575493812561,
+          "alternatives": [
+            {
+              "text": " breathing",
+              "logprob": -0.601575493812561
+            },
+            {
+              "text": " alive",
+              "logprob": -1.476575493812561
+            },
+            {
+              "text": " it",
+              "logprob": -1.726575493812561
+            },
+            {
+              "text": " the",
+              "logprob": -4.4765753746032715
+            },
+            {
+              "text": " reflecting",
+              "logprob": -5.2265753746032715
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "logprob": -0.12222512066364288,
+          "alternatives": [
+            {
+              "text": ".",
+              "logprob": -0.12222512066364288
+            },
+            {
+              "text": ".\n\n",
+              "logprob": -2.247225046157837
+            },
+            {
+              "text": ",",
+              "logprob": -4.997225284576416
+            },
+            {
+              "text": " with",
+              "logprob": -6.247225284576416
+            },
+            {
+              "text": " in",
+              "logprob": -8.622224807739258
+            }
+          ]
+        },
+        {
+          "text": "  \n\n",
+          "logprob": -3.197042942047119,
+          "alternatives": [
+            {
+              "text": " He",
+              "logprob": -0.9470428228378296
+            },
+            {
+              "text": " The",
+              "logprob": -1.1970428228378296
+            },
+            {
+              "text": " When",
+              "logprob": -2.322042942047119
+            },
+            {
+              "text": " It",
+              "logprob": -2.947042942047119
+            },
+            {
+              "text": "  \n\n",
+              "logprob": -3.197042942047119
+            }
+          ]
+        },
+        {
+          "text": "The",
+          "logprob": -0.5026003122329712,
+          "alternatives": [
+            {
+              "text": "The",
+              "logprob": -0.5026003122329712
+            },
+            {
+              "text": "He",
+              "logprob": -1.1276003122329712
+            },
+            {
+              "text": "It",
+              "logprob": -4.252600193023682
+            },
+            {
+              "text": "When",
+              "logprob": -4.502600193023682
+            },
+            {
+              "text": "As",
+              "logprob": -4.502600193023682
+            }
+          ]
+        },
+        {
+          "text": " keeper",
+          "logprob": -0.09332078695297241,
+          "alternatives": [
+            {
+              "text": " keeper",
+              "logprob": -0.09332078695297241
+            },
+            {
+              "text": " first",
+              "logprob": -4.093320846557617
+            },
+            {
+              "text": " wind",
+              "logprob": -4.343320846557617
+            },
+            {
+              "text": " next",
+              "logprob": -4.343320846557617
+            },
+            {
+              "text": " words",
+              "logprob": -4.468320846557617
+            }
+          ]
+        },
+        {
+          "text": ",",
+          "logprob": -0.4332360029220581,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -0.4332360029220581
+            },
+            {
+              "text": " stared",
+              "logprob": -2.5582361221313477
+            },
+            {
+              "text": " sat",
+              "logprob": -2.8082361221313477
+            },
+            {
+              "text": " read",
+              "logprob": -3.3082361221313477
+            },
+            {
+              "text": " looked",
+              "logprob": -3.8082361221313477
+            }
+          ]
+        },
+        {
+          "text": " Elias",
+          "logprob": -0.4160204231739044,
+          "alternatives": [
+            {
+              "text": " Elias",
+              "logprob": -0.4160204231739044
+            },
+            {
+              "text": " El",
+              "logprob": -2.166020393371582
+            },
+            {
+              "text": " a",
+              "logprob": -2.291020393371582
+            },
+            {
+              "text": " an",
+              "logprob": -3.541020393371582
+            },
+            {
+              "text": " Eli",
+              "logprob": -3.978520393371582
+            }
+          ]
+        },
+        {
+          "text": ",",
+          "logprob": -0.6223435997962952,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -0.6223435997962952
+            },
+            {
+              "text": " V",
+              "logprob": -0.9973435997962952
+            },
+            {
+              "text": " Th",
+              "logprob": -3.7473435401916504
+            },
+            {
+              "text": " Vance",
+              "logprob": -3.9973435401916504
+            },
+            {
+              "text": " Thorn",
+              "logprob": -4.24734354019165
+            }
+          ]
+        },
+        {
+          "text": " sat",
+          "logprob": -1.441237211227417,
+          "alternatives": [
+            {
+              "text": " sat",
+              "logprob": -1.441237211227417
+            },
+            {
+              "text": " had",
+              "logprob": -1.941237211227417
+            },
+            {
+              "text": " stared",
+              "logprob": -2.191237211227417
+            },
+            {
+              "text": " studied",
+              "logprob": -2.941237211227417
+            },
+            {
+              "text": " was",
+              "logprob": -3.066237211227417
+            }
+          ]
+        },
+        {
+          "text": " at",
+          "logprob": -1.3739607334136963,
+          "alternatives": [
+            {
+              "text": " in",
+              "logprob": -0.9989606738090515
+            },
+            {
+              "text": " at",
+              "logprob": -1.3739607334136963
+            },
+            {
+              "text": " for",
+              "logprob": -2.6239607334136963
+            },
+            {
+              "text": " down",
+              "logprob": -3.1239607334136963
+            },
+            {
+              "text": " by",
+              "logprob": -3.1239607334136963
+            }
+          ]
+        },
+        {
+          "text": " the",
+          "logprob": -0.3879737854003906,
+          "alternatives": [
+            {
+              "text": " the",
+              "logprob": -0.3879737854003906
+            },
+            {
+              "text": " his",
+              "logprob": -1.1379737854003906
+            },
+            {
+              "text": " a",
+              "logprob": -6.887973785400391
+            },
+            {
+              "text": " night",
+              "logprob": -10.01297378540039
+            },
+            {
+              "text": " an",
+              "logprob": -11.38797378540039
+            }
+          ]
+        },
+        {
+          "text": " edge",
+          "logprob": -1.0882822275161743,
+          "alternatives": [
+            {
+              "text": " edge",
+              "logprob": -1.0882822275161743
+            },
+            {
+              "text": " table",
+              "logprob": -1.4632822275161743
+            },
+            {
+              "text": " stone",
+              "logprob": -1.8382822275161743
+            },
+            {
+              "text": " crumbling",
+              "logprob": -2.9632821083068848
+            },
+            {
+              "text": " rust",
+              "logprob": -3.4632821083068848
+            }
+          ]
+        },
+        {
+          "text": " of",
+          "logprob": 0,
+          "alternatives": [
+            {
+              "text": " of",
+              "logprob": 0
+            },
+            {
+              "text": ",",
+              "logprob": -16.875
+            },
+            {
+              "text": ".",
+              "logprob": -19.75
+            },
+            {
+              "text": " with",
+              "logprob": -19.875
+            },
+            {
+              "text": " his",
+              "logprob": -20.25
+            }
+          ]
+        },
+        {
+          "text": " the",
+          "logprob": -0.38716545701026917,
+          "alternatives": [
+            {
+              "text": " the",
+              "logprob": -0.38716545701026917
+            },
+            {
+              "text": " his",
+              "logprob": -1.1371654272079468
+            },
+            {
+              "text": " a",
+              "logprob": -8.137165069580078
+            },
+            {
+              "text": " an",
+              "logprob": -13.512165069580078
+            },
+            {
+              "text": " their",
+              "logprob": -15.512165069580078
+            }
+          ]
+        },
+        {
+          "text": " rock",
+          "logprob": -2.090217113494873,
+          "alternatives": [
+            {
+              "text": " stone",
+              "logprob": -0.8402169942855835
+            },
+            {
+              "text": " cliff",
+              "logprob": -1.7152169942855835
+            },
+            {
+              "text": " rock",
+              "logprob": -2.090217113494873
+            },
+            {
+              "text": " rocky",
+              "logprob": -3.090217113494873
+            },
+            {
+              "text": " crumbling",
+              "logprob": -3.590217113494873
+            }
+          ]
+        },
+        {
+          "text": " platform",
+          "logprob": -1.4247642755508423,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -1.1747642755508423
+            },
+            {
+              "text": " shelf",
+              "logprob": -1.2997642755508423
+            },
+            {
+              "text": " platform",
+              "logprob": -1.4247642755508423
+            },
+            {
+              "text": " ledge",
+              "logprob": -3.2997641563415527
+            },
+            {
+              "text": " cliff",
+              "logprob": -4.049764156341553
+            }
+          ]
+        },
+        {
+          "text": ",",
+          "logprob": -0.01411396637558937,
+          "alternatives": [
+            {
+              "text": ",",
+              "logprob": -0.01411396637558937
+            },
+            {
+              "text": ".",
+              "logprob": -5.514113903045654
+            },
+            {
+              "text": " and",
+              "logprob": -5.764113903045654
+            },
+            {
+              "text": " with",
+              "logprob": -6.014113903045654
+            },
+            {
+              "text": " overlooking",
+              "logprob": -6.139113903045654
+            }
+          ]
+        },
+        {
+          "text": " the",
+          "logprob": -0.5530185103416443,
+          "alternatives": [
+            {
+              "text": " the",
+              "logprob": -0.5530185103416443
+            },
+            {
+              "text": " staring",
+              "logprob": -1.928018569946289
+            },
+            {
+              "text": " his",
+              "logprob": -2.053018569946289
+            },
+            {
+              "text": " watching",
+              "logprob": -3.678018569946289
+            },
+            {
+              "text": " wind",
+              "logprob": -4.178018569946289
+            }
+          ]
+        },
+        {
+          "text": " sea",
+          "logprob": -1.4167760610580444,
+          "alternatives": [
+            {
+              "text": " wind",
+              "logprob": -0.6667760610580444
+            },
+            {
+              "text": " sea",
+              "logprob": -1.4167760610580444
+            },
+            {
+              "text": " cold",
+              "logprob": -1.9167760610580444
+            },
+            {
+              "text": " salt",
+              "logprob": -2.916776180267334
+            },
+            {
+              "text": " ocean",
+              "logprob": -4.291776180267334
+            }
+          ]
+        },
+        {
+          "text": " ch",
+          "logprob": -4.125922679901123,
+          "alternatives": [
+            {
+              "text": " whisper",
+              "logprob": -1.3759227991104126
+            },
+            {
+              "text": " wind",
+              "logprob": -1.3759227991104126
+            },
+            {
+              "text": " roaring",
+              "logprob": -2.000922679901123
+            },
+            {
+              "text": " crashing",
+              "logprob": -2.875922679901123
+            },
+            {
+              "text": " below",
+              "logprob": -3.125922679901123
+            }
+          ]
+        },
+        {
+          "text": "urning",
+          "logprob": -0.004140258301049471,
+          "alternatives": [
+            {
+              "text": "urning",
+              "logprob": -0.004140258301049471
+            },
+            {
+              "text": "attering",
+              "logprob": -5.754140377044678
+            },
+            {
+              "text": "af",
+              "logprob": -7.379140377044678
+            },
+            {
+              "text": "ipping",
+              "logprob": -9.12913990020752
+            },
+            {
+              "text": "om",
+              "logprob": -10.12913990020752
+            }
+          ]
+        },
+        {
+          "text": " below",
+          "logprob": -0.13438484072685242,
+          "alternatives": [
+            {
+              "text": " below",
+              "logprob": -0.13438484072685242
+            },
+            {
+              "text": " beneath",
+              "logprob": -2.259384870529175
+            },
+            {
+              "text": " against",
+              "logprob": -5.509384632110596
+            },
+            {
+              "text": " behind",
+              "logprob": -5.759384632110596
+            },
+            {
+              "text": " in",
+              "logprob": -5.884384632110596
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "logprob": -0.5987496972084045,
+          "alternatives": [
+            {
+              "text": ".",
+              "logprob": -0.5987496972084045
+            },
+            {
+              "text": " like",
+              "logprob": -1.2237496376037598
+            },
+            {
+              "text": " in",
+              "logprob": -2.7237496376037598
+            },
+            {
+              "text": ",",
+              "logprob": -2.9737496376037598
+            },
+            {
+              "text": " him",
+              "logprob": -3.4737496376037598
+            }
+          ]
+        },
+        {
+          "text": " He",
+          "logprob": -0.28611043095588684,
+          "alternatives": [
+            {
+              "text": " He",
+              "logprob": -0.28611043095588684
+            },
+            {
+              "text": " The",
+              "logprob": -2.2861104011535645
+            },
+            {
+              "text": " His",
+              "logprob": -2.5361104011535645
+            },
+            {
+              "text": " For",
+              "logprob": -3.1611104011535645
+            },
+            {
+              "text": " Rain",
+              "logprob": -4.7861104011535645
+            }
+          ]
+        },
+        {
+          "text": " traced",
+          "logprob": -1.8842387199401855,
+          "alternatives": [
+            {
+              "text": " had",
+              "logprob": -1.1342387199401855
+            },
+            {
+              "text": " stared",
+              "logprob": -1.5092387199401855
+            },
+            {
+              "text": " traced",
+              "logprob": -1.8842387199401855
+            },
+            {
+              "text": " studied",
+              "logprob": -3.0092387199401855
+            },
+            {
+              "text": " read",
+              "logprob": -3.1342387199401855
+            }
+          ]
+        },
+        {
+          "text": " the",
+          "logprob": -0.039177119731903076,
+          "alternatives": [
+            {
+              "text": " the",
+              "logprob": -0.039177119731903076
+            },
+            {
+              "text": " a",
+              "logprob": -3.414177179336548
+            },
+            {
+              "text": " his",
+              "logprob": -5.539176940917969
+            },
+            {
+              "text": " each",
+              "logprob": -7.039176940917969
+            },
+            {
+              "text": " one",
+              "logprob": -7.539176940917969
+            }
+          ]
+        },
+        {
+          "text": " first",
+          "logprob": -2.5941853523254395,
+          "alternatives": [
+            {
+              "text": " symbols",
+              "logprob": -0.8441852331161499
+            },
+            {
+              "text": " words",
+              "logprob": -1.09418523311615
+            },
+            {
+              "text": " first",
+              "logprob": -2.5941853523254395
+            },
+            {
+              "text": " script",
+              "logprob": -2.9691853523254395
+            },
+            {
+              "text": " letters",
+              "logprob": -3.7191853523254395
+            }
+          ]
+        }
+      ],
+      "model": "Qwen3-4B-Instruct-2507",
+      "seed": 42,
+      "finish_reason": "length",
+      "source": "live",
+      "id": "b1",
+      "parentId": "b0",
+      "forkIndex": 4,
+      "forcedText": " parchment",
+      "cost": 5.410106521571685,
+      "totalCost": 5.410106521571685,
+      "interventions": [
+        {
+          "index": 4,
+          "text": " parchment",
+          "cost": 5.410106521571685
+        }
+      ]
+    }
+  ],
+  "activeId": "b1"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "forklight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small language-model branching lab with a probability budget.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
