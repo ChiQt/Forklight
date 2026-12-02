@@ -2,7 +2,7 @@
 
 **How much surprise does it take to change a story?**
 
-[简体中文](README.zh-CN.md) · [How it works](docs/architecture.md) · [MIT license](LICENSE)
+[Live demo](https://chiqt.github.io/Forklight/) · [简体中文](README.zh-CN.md) · [How it works](docs/architecture.md) · [MIT license](LICENSE)
 
 Forklight is a small, interactive laboratory for language-model continuations. Inspect a token, choose a less likely alternative, and spend a few **detour bits** to send the story somewhere else. Keep the original, compare branches, and export the experiment.
 
@@ -12,7 +12,9 @@ The creative challenge: change the mood of a tiny science-fiction story within a
 
 ### Try it
 
-Requires Python 3.10+ and a modern browser. No `pip install`, API key, model download, or frontend build is needed for the demo.
+**[Open the playground](https://chiqt.github.io/Forklight/)** — no installation or account needed. The public site includes the interactive story demo and the recorded Qwen experiment.
+
+To run locally, use Python 3.10+ and a modern browser. No `pip install`, API key, model download, or frontend build is needed for the demo.
 
 ```sh
 python server.py
@@ -99,9 +101,9 @@ The entire public demo lives in `web/`. It needs no backend, secrets, or build s
 
 1. Push this project to your GitHub repository.
 2. Under **Settings → Pages → Build and deployment**, choose **GitHub Actions**.
-3. Under **Actions → Deploy demo to Pages**, run the workflow on your default branch.
+3. Under **Actions → Deploy demo to Pages**, run the workflow on `main`, or push a change to `web/` on `main`.
 
-The workflow publishes only `web/`; it runs manually. GitHub returns the deployed URL. A Pages deployment offers the illustrative demo and recorded Qwen example; use the local Python app for new live model requests. See [GitHub's custom workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) for repository settings.
+The workflow publishes only `web/`. Changes to that directory or the Pages workflow on `main` deploy automatically; manual runs are also supported. The published demo is at **[chiqt.github.io/Forklight](https://chiqt.github.io/Forklight/)**. A Pages deployment offers the illustrative demo and recorded Qwen example; use the local Python app for new live model requests. See [GitHub's custom workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) for repository settings.
 
 ### Read the code
 

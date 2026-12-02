@@ -2,7 +2,7 @@
 
 **改变一个故事，需要多少「意外」？**
 
-[English](README.md) · [实现原理](docs/architecture.zh-CN.md) · [MIT 许可证](LICENSE)
+[在线体验](https://chiqt.github.io/Forklight/) · [English](README.md) · [实现原理](docs/architecture.zh-CN.md) · [MIT 许可证](LICENSE)
 
 Forklight 是一个轻量的语言模型续写实验室。点击一个 token，选择概率更低的候选，花费少量**绕行比特（detour bits）**，让故事走向另一条路径。保留原文、比较分支，再把整个实验导出。
 
@@ -12,7 +12,9 @@ Forklight 是一个轻量的语言模型续写实验室。点击一个 token，�
 
 ### 立即运行
 
-需要 Python 3.10+ 和现代浏览器。演示模式无需 `pip install`、API key、模型下载或前端构建。
+**[直接打开实验室](https://chiqt.github.io/Forklight/)**，无需安装或注册。公开页面包含可交互的故事演示和真实 Qwen 实验记录。
+
+本地运行需要 Python 3.10+ 和现代浏览器。演示模式无需 `pip install`、API key、模型下载或前端构建。
 
 ```sh
 python server.py
@@ -99,9 +101,9 @@ python server.py
 
 1. 将项目推送到你的 GitHub 仓库。
 2. 在 **Settings → Pages → Build and deployment** 中选择 **GitHub Actions**。
-3. 在 **Actions → Deploy demo to Pages** 中，针对默认分支手动运行工作流。
+3. 在 **Actions → Deploy demo to Pages** 中，针对 `main` 手动运行工作流，或者向 `main` 推送 `web/` 的变更。
 
-工作流只发布 `web/`，由手动操作触发。部署成功后 GitHub 会返回网址。Pages 提供说明性演示和 Qwen 实测记录；生成新的实时续文请使用本地 Python 应用。仓库设置见 [GitHub 自定义工作流文档](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
+工作流只发布 `web/`。`main` 上该目录或 Pages 工作流的变更会自动部署，也支持手动运行。公开演示地址为 **[chiqt.github.io/Forklight](https://chiqt.github.io/Forklight/)**。Pages 提供说明性演示和 Qwen 实测记录；生成新的实时续文请使用本地 Python 应用。仓库设置见 [GitHub 自定义工作流文档](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
 
 ### 阅读代码
 

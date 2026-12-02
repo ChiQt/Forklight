@@ -383,6 +383,8 @@ $('import-file').onchange = async () => {
 };
 
 newDemo();
-// A 404 here is expected on GitHub Pages: the demo has no backend dependency.
-fetch('api/config').then(response => response.ok ? response.json() : {live: false})
-  .then(value => { config = value; render(); }).catch(() => {});
+// The optional bridge binds to loopback. Public static demos never probe an API.
+if (['localhost', '127.0.0.1'].includes(location.hostname)) {
+  fetch('api/config').then(response => response.ok ? response.json() : {live: false})
+    .then(value => { config = value; render(); }).catch(() => {});
+}
