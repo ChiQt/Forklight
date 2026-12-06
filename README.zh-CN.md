@@ -131,7 +131,7 @@ python -m unittest discover -s tests
 
 ### 参考与定位
 
-Token 可视化和分支生成已有优秀实践：[Transformer Explainer](https://github.com/poloclub/transformer-explainer) 通过交互展示 Transformer 内部计算，[Multiverse](https://github.com/gfxroy/multiverse) 通过 logprobs 探索候选续写。Forklight 聚焦更小的创作实验：**按概率计价的干预、有限预算，以及可检查的分支记录**，并保持运行时无第三方依赖。项目不声称首创分支生成。
+Token 可视化和分支生成已有优秀实践：[Transformer Explainer](https://github.com/poloclub/transformer-explainer) 通过交互展示 Transformer 内部计算，[Multiverse](https://github.com/gfxroy/multiverse) 通过 logprobs 探索候选续写。Forklight 聚焦更小的创作实验：**按概率计价的干预、有限预算，以及可检查的分支记录**，并保持运行时无第三方依赖。
 
 [nanoGPT](https://github.com/karpathy/nanoGPT) 和 [micrograd](https://github.com/karpathy/micrograd) 启发了直接、易读的代码风格。Forklight 为独立实现，与上述项目无隶属关系。
 
