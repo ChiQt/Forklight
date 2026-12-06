@@ -131,8 +131,8 @@ The **38 automated tests** (14 Node.js, 24 Python) cover branch accounting, reco
 
 ### Context and scope
 
-Token visualizations and branching generation already exist. [Transformer Explainer](https://github.com/poloclub/transformer-explainer) teaches Transformer internals interactively; [Multiverse](https://github.com/gfxroy/multiverse) explores alternative completions through logprobs. Forklight concentrates on a smaller creative experiment: **probability-priced interventions, a finite budget, and an inspectable branching record**, in a dependency-free runtime. It does not claim to have invented branching generation.
+Token visualizations and branching generation already exist. [Transformer Explainer](https://github.com/poloclub/transformer-explainer) teaches Transformer internals interactively; [Multiverse](https://github.com/gfxroy/multiverse) explores alternative completions through logprobs. Forklight concentrates on a smaller experiment: **probability-priced interventions, a finite budget, and an inspectable branching record**, in a dependency-free runtime. 
 
-[nanoGPT](https://github.com/karpathy/nanoGPT) and [micrograd](https://github.com/karpathy/micrograd) inform the preference for readable, direct code. Forklight is independently implemented and is not affiliated with those projects.
+[nanoGPT](https://github.com/karpathy/nanoGPT) and [micrograd](https://github.com/karpathy/micrograd) inform the preference for readable, direct code. Forklight is independently implemented.
 
 Built by [ChiQt](https://github.com/ChiQt). Code and included original demo fixtures are released under the [MIT license](LICENSE).
